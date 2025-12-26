@@ -9,6 +9,10 @@ workshop3-gsheets-mcp/.env
 workshop3-gsheets-mcp/service_account.json
 workshop4-mcp-csv-agent/.venv/
 workshop4-mcp-csv-agent/.env
+workshop5-multi-agent/.venv/
+workshop5-multi-agent/.env
+workshop6-trip-planner/.venv/
+workshop6-trip-planner/.env
 __pycache__/
 *.pyc
 .DS_Store
